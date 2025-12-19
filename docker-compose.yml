@@ -1,0 +1,6 @@
+services:
+  heic-converter:
+    build: .
+    volumes:
+      - ./input:/app/input:ro
+      - ./output:/app/output
